@@ -1,5 +1,5 @@
-[[Home]]
-[README](https://github.com/chewiebug/GCViewer#readme)  
+[[Home]]  
+[[Features]]
 [[Mailinglists]]  
 [[BugReports]]  
 [[Downloads|Changelog]]  
