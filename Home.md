@@ -4,6 +4,7 @@ Overview of the documentation topics:
 
 * [README](https://github.com/chewiebug/GCViewer#readme) in the source tree. It contains a description of the current set of features and known bugs. Also included are a very short description of how to report bugs and how to participate as a developer.
 * [[Mailinglists]]: How to be notified of releases or ask questions
+* [[BugReports]]: You have found a bug? Please report it!
 * [[Downloads|Changelog]]: Download links and change description of the changes for each release
 * [[License]]: GNU LGPL
 * [[Contributors]]: How to contribute code / documentation ...
