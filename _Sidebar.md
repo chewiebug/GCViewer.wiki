@@ -1,5 +1,5 @@
 [[Home]]  
-[[Features]]
+[[Features]]  
 [[Mailinglists]]  
 [[BugReports]]  
 [[Downloads|Changelog]]  
