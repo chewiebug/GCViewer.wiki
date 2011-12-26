@@ -1,0 +1,1 @@
+Currently there is only the [README](https://github.com/chewiebug/GCViewer#readme) file in the source tree. It contains a description of the current set of features and known bugs.
