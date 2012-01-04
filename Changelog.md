@@ -4,6 +4,7 @@ On this page you find the description of all changes in the releases and the bin
 * "zero"-point of chart starts with first gc event (not always assumed, that "0" seconds is start)
 * new panel showing details about gc pauses found in the log file
 * ignore entries made by `-XX:+PrintHeapAtGC`
+* ignore entries made by `-XX:+PrintAdaptiveSizePolicy`
 
 ### [GCViewer 1.31-RC3](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC3.zip) 04.12.2011 (changes since 1.31-RC2)
 * More accurate parsing of G1 GC logs
