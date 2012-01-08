@@ -5,6 +5,6 @@ Overview of the documentation topics:
 * [[Features]]: Description of the features of gcviewer.
 * [[Mailinglists]]: How to be notified of releases or ask questions
 * [[BugReports]]: You have found a bug? Please report it!
-* [[Downloads|Changelog]]: Download links and change description of the changes for each release
+* [[Downloads / Changelog|Changelog]]: Download links and change description of the changes for each release
 * [[License]]: GNU LGPL
 * [[Contributors]]: How to contribute code / documentation ...
