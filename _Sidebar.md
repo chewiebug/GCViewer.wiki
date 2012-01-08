@@ -2,6 +2,6 @@
 [[Features]]  
 [[Mailinglists]]  
 [[BugReports]]  
-[[Downloads|Changelog]]  
+[[Downloads / Changelog|Changelog]]  
 [[License]]  
 [[Contributors]]  

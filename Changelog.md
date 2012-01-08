@@ -5,6 +5,7 @@ On this page you find the description of all changes in the releases and the bin
 * new panel showing details about gc pauses found in the log file
 * ignore entries made by `-XX:+PrintHeapAtGC`
 * ignore entries made by `-XX:+PrintAdaptiveSizePolicy`
+* horizontal scrolling in chart with mouse wheel is faster
 
 ### [GCViewer 1.31-RC3](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC3.zip) 04.12.2011 (changes since 1.31-RC2)
 * More accurate parsing of G1 GC logs
