@@ -1,4 +1,4 @@
-# Some interesting links concerning garbage collection
+## Some interesting links concerning garbage collection
 
 ### Know how about java gc
 [Sun's memory management white paper](http://java.sun.com/j2se/reference/whitepapers/memorymanagement%5Fwhitepaper.pdf) lots of background knowledge but only up to java 1.5  
