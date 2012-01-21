@@ -8,3 +8,4 @@ Overview of the documentation topics:
 * [[Downloads / Changelog|Changelog]]: Download links and change description of the changes for each release
 * [[License]]: GNU LGPL
 * [[Contributors]]: How to contribute code / documentation ...
+* [[Links]]: A few links I found helpful
