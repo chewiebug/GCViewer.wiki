@@ -1,5 +1,17 @@
-On this page you find the description of all changes in the releases and the binary downloads. If you prefer the source code, the [entry page](https://github.com/chewiebug/GCViewer) of the project gives you access to the latest code in the repository ("zip" button) and the [tags section](https://github.com/chewiebug/GCViewer/tags) allows you to find the source code belonging to the binary files here.
+On this page you find the description of all changes in the releases 
+and the binary downloads. If you prefer the source code:  
+* [latest in repository](https://github.com/chewiebug/GCViewer/zipball/master)
+* per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
  
+### GCViewer 1.31 (changes since 1.31-RC5)
+* Update for G1 parser and jdk 1.7u2 (`-XX:+PrintGCDetails` format changed)
+ 
+### [GCViewer 1.31-RC5](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC5.zip) 05.02.2012 (changes since 1.31-RC4)
+* `-XX:+PrintAdaptiveSizePolicy` implemented for java 1.4 / 1.5 as well
+* small bugfixes in G1 parser / metric calculation
+* G1: treat "Mark stack is full" messages as separate event
+* improved accuracy of young and tenured generation in chart 
+
 ### [GCViewer 1.31-RC4](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC4.zip) 11.01.2012 (changes since 1.31-RC3)
 * "zero"-point of chart starts with first gc event (not always assumed, that "0" seconds is start)
 * new panel showing details about gc pauses found in the log file
