@@ -1,6 +1,8 @@
 On this page you find the description of all changes in the releases 
-and the binary downloads. If you prefer the source code:  
-* [latest in repository](https://github.com/chewiebug/GCViewer/zipball/master)
+and the binary downloads.  
+If you prefer the source code:
+
+* latest in repository: https://github.com/chewiebug/GCViewer/zipball/master
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
  
 ### GCViewer 1.31 (changes since 1.31-RC5)
