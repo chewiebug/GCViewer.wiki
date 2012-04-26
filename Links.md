@@ -7,6 +7,7 @@
 [Eric Bruno (Dr. Dobb's) explains G1](http://drdobbs.com/jvm/219401061) how does G1 work?  
 [Angelika Langer's article on garbage collection algorithms (German)](http://www.angelikalanger.com/Articles/EffectiveJava/26.GarbageCollection/26.GarbageCollection.html) in depth information on gc algorithms written in German  
 [Angelika Langer's article on 'Garbage Collection Tuning' (German)](http://www.angelikalanger.com/Articles/EffectiveJava/26.GarbageCollection/26.GarbageCollection.html) helpful information on tuning goals and how to achieve them in German    
+[How to tame java GC pauses? (Alexay Ragozin)](http://java.dzone.com/articles/how-tame-java-gc-pauses) Tuning of large heaps (16GB and larger) using CMS
 ### JVM options
 [tagtraum industries list of vm flags](http://tagtraum.com/gcviewer-vmflags.html) The initial developer of GCViewer collected quite a few vm options (up to java 1.5)  
 [Alexey Ragozin's blog](http://blog.ragozin.info/2011/09/hotspot-jvm-garbage-collection-options.html) JVM garbage collection options cheat sheet very clearly laid out (including G1 options)  
