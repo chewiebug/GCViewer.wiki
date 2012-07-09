@@ -6,19 +6,20 @@ If you prefer the source code:
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
  
 ### GCViewer 1.31 (changes since 1.31-RC5)
-* updates to the G1 parser
+* updates to the Sun / Oracle G1 parser
   * support new output format (`-XX:+PrintGCDetails`) in jdk 1.7u2+
   * support `-XX:+PrintTenuringDistribution` (output ignored)
   * support `-XX:+PrintGCApplicationStoppedTime` (output ignored)
   * support `-XX:+PrintGCApplicationConcurrentTime` (output ignored)
-* updates to the CMS parser
+* updates to the Sun / Oracle CMS parser
   * support `-XX:+CMSScavengeBeforeRemark`
   * support `-XX:+PrintPromotionFailure` (output ignored)
   * support AdaptiveSizePolicy-CMS (`-XX:+UseConcMarkSweepGC` `-XX:+PrintAdaptiveSizePolicy`)
 * improved performance in chart for large gc logs
 * support B as memory unit
 * bug in unittests fixed when they were run in a different timezone than GMT+1
-* Support for OSX application bundles (supplied by [Johan Kaving](https://github.com/jkaving))
+* support for OSX application bundles (supplied by [Johan Kaving](https://github.com/jkaving))
+* support for new timestamp format in IBM JDK 6 (supplied by [Cka3o4Huk](https://github.com/Cka3o4Huk))
  
 ### [GCViewer 1.31-RC5](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC5.zip) 05.02.2012 (changes since 1.31-RC4)
 * `-XX:+PrintAdaptiveSizePolicy` implemented for java 1.4 / 1.5 as well
