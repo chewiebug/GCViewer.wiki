@@ -5,7 +5,7 @@ If you prefer the source code:
 * latest in repository: https://github.com/chewiebug/GCViewer/zipball/master
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
  
-### GCViewer 1.31 (changes since 1.31-RC5)
+### [GCViewer 1.31](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31.zip) 14.07.2012 (changes since 1.31-RC5)
 * updates to the Sun / Oracle G1 parser
   * support new output format (`-XX:+PrintGCDetails`) in jdk 1.7u2+
   * support `-XX:+PrintTenuringDistribution` (output ignored)
