@@ -7,6 +7,7 @@ If you prefer the source code:
  
 ### GCViewer 1.32-SNAPSHOT (changes since 1.31)
 * new graphs for tenured and young generation
+* support for G1 algorithm updated
  
 ### [GCViewer 1.31](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31.zip) 14.07.2012 (changes since 1.31-RC5)
 * updates to the Sun / Oracle G1 parser
