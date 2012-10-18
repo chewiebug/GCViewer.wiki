@@ -12,6 +12,7 @@ If you prefer the source code:
 * support for JRockit 1.6 (supplied by [Rupesh Ramachandran](https://github.com/rupeshr), [issue #29]( https://github.com/chewiebug/GCViewer/pull/29))
 * support for command line only mode (supplied by [Peter Bilstein](https://github.com/pbilstein), [issue #26](https://github.com/chewiebug/GCViewer/pull/26))
 * support decimals for zoom factor (supplied by [Bernd Eckenfels](https://github.com/ecki), [issue #39](https://github.com/chewiebugGCViewer/pull/39))
+* support -XX:+PrintAdaptiveSizePolicy -XX:-UseAdaptiveSizePolicy (print without use, [issue #36](https://github.com/chewiebugGCViewer/pull/36))
 
 ### [GCViewer 1.31](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31.zip) 14.07.2012 (changes since 1.31-RC5)
 * updates to the Sun / Oracle G1 parser
