@@ -5,7 +5,7 @@ If you prefer the source code:
 * latest in repository: https://github.com/chewiebug/GCViewer/zipball/master
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
  
-### GCViewer 1.32-SNAPSHOT (changes since 1.31)
+### GCViewer 1.32-SNAPSHOT [[download]](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.32-SNAPSHOT.zip) [[download mac]](https://github.com/downloads/chewiebug/GCViewer/gcviewer_mac_1.32-SNAPSHOT.zip) (changes since 1.31) - DEVELOPMENT RELEASE (latest source)
 * new graphs for tenured and young generation
 * support for G1 algorithm updated
 * clicking on scrollbar in chart moves exactly one page ([issue #28](https://github.com/chewiebug/GCViewer/issues/28))
