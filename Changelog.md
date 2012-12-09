@@ -18,6 +18,8 @@ If you prefer the source code:
 * support -XX:PrintCMSStatistics=2 (output ignored, [issue #33](https://github.com/chewiebug/GCViewer/pull/33))
 * better recognition of file format (supplied by [Andrey Skripalschikov](https://github.com/debugger-rus), [issue #42](https://github.com/chewiebug/GCViewer/pull/42))
 * support -XX:+CMSScavengeBeforeRemark in Sun JDK1.5 ([issue #41](https://github.com/chewiebug/GCViewer/issues/41))
+* improved performance in chart for large gc logs (supplied by [Nigel Gentleman](https://github.com/nigelzor), [issue #48](https://github.com/chewiebug/GCViewer/pull/48))
+* add new export format "simple gc log" (gchisto compatible, [issue #49](https://github.com/chewiebug/GCViewer/issues/49))
 
 ### [GCViewer 1.31](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31.zip) 14.07.2012 (changes since 1.31-RC5)
 * updates to the Sun / Oracle G1 parser
