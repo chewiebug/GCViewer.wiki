@@ -6,8 +6,8 @@ If you prefer the source code:
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
  
 ### GCViewer 1.32-SNAPSHOT - DEVELOPMENT RELEASE (latest source) (changes since 1.31) 
-[download](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.32-SNAPSHOT.zip)
-| [download mac](https://github.com/downloads/chewiebug/GCViewer/gcviewer_mac_1.32-SNAPSHOT.zip)
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.32-SNAPSHOT.jar/download)
+| [download mac](http://sourceforge.net/projects/gcviewer/files/gcviewer-mac-1.32-SNAPSHOT.zip/download)
 * new graphs for tenured and young generation
 * support for G1 algorithm updated
 * clicking on scrollbar in chart moves exactly one page ([issue #28](https://github.com/chewiebug/GCViewer/issues/28))
@@ -21,7 +21,7 @@ If you prefer the source code:
 * improved performance in chart for large gc logs (supplied by [Nigel Gentleman](https://github.com/nigelzor), [issue #48](https://github.com/chewiebug/GCViewer/pull/48))
 * add new export format "simple gc log" (gchisto compatible, [issue #49](https://github.com/chewiebug/GCViewer/issues/49))
 
-### [GCViewer 1.31](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31.zip) 14.07.2012 (changes since 1.31-RC5)
+### [GCViewer 1.31](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.31.zip/download) 14.07.2012 (changes since 1.31-RC5)
 * updates to the Sun / Oracle G1 parser
   * support new output format (`-XX:+PrintGCDetails`) in jdk 1.7u2+
   * support `-XX:+PrintTenuringDistribution` (output ignored)
@@ -37,20 +37,20 @@ If you prefer the source code:
 * support for OSX application bundles (supplied by [Johan Kaving](https://github.com/jkaving))
 * support for new timestamp format in IBM JDK 6 (supplied by [Cka3o4Huk](https://github.com/Cka3o4Huk))
  
-### [GCViewer 1.31-RC5](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC5.zip) 05.02.2012 (changes since 1.31-RC4)
+### [GCViewer 1.31-RC5](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.31-RC5.zip/download) 05.02.2012 (changes since 1.31-RC4)
 * `-XX:+PrintAdaptiveSizePolicy` implemented for java 1.4 / 1.5 as well
 * small bugfixes in G1 parser / metric calculation
 * G1: treat "Mark stack is full" messages as separate event
 * improved accuracy of young and tenured generation in chart 
 
-### [GCViewer 1.31-RC4](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC4.zip) 11.01.2012 (changes since 1.31-RC3)
+### [GCViewer 1.31-RC4](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.31-RC4.zip/download) 11.01.2012 (changes since 1.31-RC3)
 * "zero"-point of chart starts with first gc event (not always assumed, that "0" seconds is start)
 * new panel showing details about gc pauses found in the log file
 * ignore entries made by `-XX:+PrintHeapAtGC`
 * ignore entries made by `-XX:+PrintAdaptiveSizePolicy`
 * horizontal scrolling in chart with mouse wheel is faster
 
-### [GCViewer 1.31-RC3](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC3.zip) 04.12.2011 (changes since 1.31-RC2)
+### [GCViewer 1.31-RC3](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.31-RC3.zip/download) 04.12.2011 (changes since 1.31-RC2)
 * More accurate parsing of G1 GC logs
 * initiatingOccupancyFraction is calculated for G1 as well
 * view settings are remembered between sessions
@@ -59,12 +59,12 @@ If you prefer the source code:
   * "initial mark level": yellow line indicating tenured heap usage when concurrent collection starts
 * less parser errors shown (detailed heap sizing statements in the of log files ignored)
 
-### [GCViewer 1.31-RC2](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC2.zip) 17.11.2011 (changes since 1.31-RC1)
+### [GCViewer 1.31-RC2](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.31-RC2.zip/download) 17.11.2011 (changes since 1.31-RC1)
 * new metric `promotion` in memory tab
 * Update of version information in about dialog
 * about dialog closes when `escape` is pressed
 
-### [GCViewer 1.31-RC1](https://github.com/downloads/chewiebug/GCViewer/gcviewer-1.31-RC1.zip) 05.11.2011 (changes since 1.29)
+### [GCViewer 1.31-RC1](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.31-RC1.zip/download) 05.11.2011 (changes since 1.29)
 * option `-XX:+PrintGCDateStamps` is supported
 * the following CMS full GCs are recognised: `ParNew (promotion failed)` and `CMS (concurrent mode failure)`
 * experimental support for G1 GC algorithm (`-verbose:GC`, but not `-XX:+PrintGCDetails`)
