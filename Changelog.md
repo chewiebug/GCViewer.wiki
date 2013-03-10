@@ -8,18 +8,24 @@ If you prefer the source code:
 ### GCViewer 1.32-SNAPSHOT - DEVELOPMENT RELEASE (latest source) (changes since 1.31) 
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.32-SNAPSHOT.jar/download)
 | [download mac](http://sourceforge.net/projects/gcviewer/files/gcviewer-mac-1.32-SNAPSHOT.zip/download)
-* new graphs for tenured and young generation
-* support for G1 algorithm updated
-* clicking on scrollbar in chart moves exactly one page ([issue #28](https://github.com/chewiebug/GCViewer/issues/28))
-* support for JRockit 1.6 (supplied by [Rupesh Ramachandran](https://github.com/rupeshr), [issue #29]( https://github.com/chewiebug/GCViewer/pull/29))
-* support for command line only mode (supplied by [Peter Bilstein](https://github.com/pbilstein), [issue #26](https://github.com/chewiebug/GCViewer/pull/26))
-* support decimals for zoom factor (supplied by [Bernd Eckenfels](https://github.com/ecki), [issue #39](https://github.com/chewiebug/GCViewer/pull/39))
-* support -XX:+PrintAdaptiveSizePolicy -XX:-UseAdaptiveSizePolicy (print without use, [issue #36](https://github.com/chewiebug/GCViewer/pull/36))
-* support -XX:PrintCMSStatistics=2 (output ignored, [issue #33](https://github.com/chewiebug/GCViewer/pull/33))
-* better recognition of file format (supplied by [Andrey Skripalschikov](https://github.com/debugger-rus), [issue #42](https://github.com/chewiebug/GCViewer/pull/42))
-* support -XX:+CMSScavengeBeforeRemark in Sun JDK1.5 ([issue #41](https://github.com/chewiebug/GCViewer/issues/41))
-* improved performance in chart for large gc logs (supplied by [Nigel Gentleman](https://github.com/nigelzor), [issue #48](https://github.com/chewiebug/GCViewer/pull/48))
-* add new export format "simple gc log" (gchisto compatible, [issue #49](https://github.com/chewiebug/GCViewer/issues/49))
+* general updates
+  * new graphs for tenured and young generation
+  * clicking on scrollbar in chart moves exactly one page ([issue #28](https://github.com/chewiebug/GCViewer/issues/28))
+  * support for command line only mode (supplied by [Peter Bilstein](https://github.com/pbilstein), [issue #26](https://github.com/chewiebug/GCViewer/pull/26))
+  * support decimals for zoom factor (supplied by [Bernd Eckenfels](https://github.com/ecki), [issue #39](https://github.com/chewiebug/GCViewer/pull/39))
+  * better recognition of file format (supplied by [Andrey Skripalschikov](https://github.com/debugger-rus), [issue #42](https://github.com/chewiebug/GCViewer/pull/42))
+  * improved performance in chart for large gc logs (supplied by [Neil Gentleman](https://github.com/nigelzor), [issue #48](https://github.com/chewiebug/GCViewer/pull/48))
+  * add new export format "simple gc log" (gchisto compatible, [issue #49](https://github.com/chewiebug/GCViewer/issues/49))
+* updates for Sun / Oracle parser
+  * support for G1 algorithm updated
+  * support -XX:+PrintAdaptiveSizePolicy -XX:-UseAdaptiveSizePolicy (print without use, [issue #36](https://github.com/chewiebug/GCViewer/pull/36))
+  * support -XX:PrintCMSStatistics=2 (output ignored, [issue #33](https://github.com/chewiebug/GCViewer/pull/33))
+  * support -XX:+CMSScavengeBeforeRemark in Sun JDK1.5 ([issue #41](https://github.com/chewiebug/GCViewer/issues/41))
+* updates for JRockit parser
+  * better support for JRockit 1.5 (supplied by [Rupesh Ramachandran](https://github.com/rupeshr), [issue #45](https://github.com/chewiebug/GCViewer/issues/45))
+  * support for JRockit 1.6 (supplied by [Rupesh Ramachandran](https://github.com/rupeshr), [issue #29]( https://github.com/chewiebug/GCViewer/pull/29))
+* updates for IBM parser
+  * support large numbers in J9 log files (supplied by [Bernd Eckenfels](https://github.com/ecki) + [Scott Fraser](https://github.com/sfraser), [issue #40] (https://github.com/chewiebug/GCViewer/issues/40))
 
 ### [GCViewer 1.31](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.31.zip/download) 14.07.2012 (changes since 1.31-RC5)
 * updates to the Sun / Oracle G1 parser
