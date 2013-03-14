@@ -5,9 +5,8 @@ If you prefer the source code:
 * latest in repository: https://github.com/chewiebug/GCViewer/zipball/master
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
  
-### GCViewer 1.32-SNAPSHOT - DEVELOPMENT RELEASE (latest source) (changes since 1.31) 
-[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.32-SNAPSHOT.jar/download)
-| [download mac](http://sourceforge.net/projects/gcviewer/files/gcviewer-mac-1.32-SNAPSHOT.zip/download)
+### [GCViewer 1.32](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.32.jar/download) 14.03.2013 (changes since 1.31) 
+[download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-mac-1.32.zip/download)
 * general updates
   * new graphs for tenured and young generation
   * clicking on scrollbar in chart moves exactly one page ([issue #28](https://github.com/chewiebug/GCViewer/issues/28))
@@ -18,9 +17,10 @@ If you prefer the source code:
   * add new export format "simple gc log" (gchisto compatible, [issue #49](https://github.com/chewiebug/GCViewer/issues/49))
 * updates for Sun / Oracle parser
   * support for G1 algorithm updated
-  * support -XX:+PrintAdaptiveSizePolicy -XX:-UseAdaptiveSizePolicy (print without use, [issue #36](https://github.com/chewiebug/GCViewer/pull/36))
-  * support -XX:PrintCMSStatistics=2 (output ignored, [issue #33](https://github.com/chewiebug/GCViewer/pull/33))
-  * support -XX:+CMSScavengeBeforeRemark in Sun JDK1.5 ([issue #41](https://github.com/chewiebug/GCViewer/issues/41))
+  * support `-XX:+PrintAdaptiveSizePolicy -XX:-UseAdaptiveSizePolicy` (print without use, [issue #36](https://github.com/chewiebug/GCViewer/pull/36))
+  * support `-XX:PrintCMSStatistics=2` (output ignored, [issue #33](https://github.com/chewiebug/GCViewer/pull/33))
+  * support `-XX:+CMSScavengeBeforeRemark` in Sun JDK1.5 ([issue #41](https://github.com/chewiebug/GCViewer/issues/41))
+  * support `-XX:+PrintTenuringDistribution` for OpenJDK1.6.0_22 ([issue #60](https://github.com/chewiebug/GCViewer/issues/60))
 * updates for JRockit parser
   * better support for JRockit 1.5 (supplied by [Rupesh Ramachandran](https://github.com/rupeshr), [issue #45](https://github.com/chewiebug/GCViewer/issues/45))
   * support for JRockit 1.6 (supplied by [Rupesh Ramachandran](https://github.com/rupeshr), [issue #29]( https://github.com/chewiebug/GCViewer/pull/29))
