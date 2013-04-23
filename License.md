@@ -17,4 +17,4 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 For LGPL see <http://www.gnu.org/licenses/lgpl.html>
 ***
 Copyright (c) 2002-2008 tagtraum industries incorporated.  
-Copyright (c) 2011-2012 Joerg Wuethrich
+Copyright (c) 2011-2013 Joerg Wuethrich
