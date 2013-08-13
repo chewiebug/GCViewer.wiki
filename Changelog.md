@@ -13,7 +13,7 @@ If you prefer the source code:
   * change JDK version from 1.6 to 1.7
   * fix display of "tenured heap" numbers in memory tab (derive from "young heap" when no information was present in event)
   * publish gcviewer to maven central (supplied by [Reinhard Nägele](https://github.com/unguiculus), [issue #54](https://github.com/chewiebug/GCViewer/pull/54))
-  * command line mode supports generation of image files (supplied by [Eugene Zimichev](https://github.com/undefz), [issue #72](https://github.com/chewiebug/GCViewer/pull/72)
+  * command line mode supports generation of image files (supplied by [Eugene Zimichev](https://github.com/undefz), [issue #72](https://github.com/chewiebug/GCViewer/pull/72))
 * updates for Sun / Oracle parser
   * G1: support decimal values in the log format (supplied by [Stephan Schroevers](https://github.com/Stephan202), [issue #58](https://github.com/chewiebug/GCViewer/pull/58) and [Ryan Gardner](https://github.com/ryangardner), [issue #65](https://github.com/chewiebug/GCViewer/pull/65))
   * G1: ignore output of `-XX:+PrintAdaptiveSizePolicy` (supplied by [Ryan Gardner](https://github.com/ryangardner), [issue #65](https://github.com/chewiebug/GCViewer/pull/65))
