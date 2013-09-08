@@ -15,9 +15,10 @@ If you prefer the source code:
   * publish gcviewer to maven central (supplied by [Reinhard Nägele](https://github.com/unguiculus), [issue #54](https://github.com/chewiebug/GCViewer/pull/54))
   * command line mode supports generation of image files (supplied by [Eugene Zimichev](https://github.com/undefz), [issue #72](https://github.com/chewiebug/GCViewer/pull/72))
   * support reading GZIPped input streams (supplied by [Hans Bausewein](https://github.com/hbswn), [issue #74](https://github.com/chewiebug/GCViewer/issues/74))
-* updates for Sun / Oracle parser
+  updates for Sun / Oracle parser
   * G1: support decimal values in the log format (supplied by [Stephan Schroevers](https://github.com/Stephan202), [issue #58](https://github.com/chewiebug/GCViewer/pull/58) and [Ryan Gardner](https://github.com/ryangardner), [issue #65](https://github.com/chewiebug/GCViewer/pull/65))
   * G1: ignore output of `-XX:+PrintAdaptiveSizePolicy` (supplied by [Ryan Gardner](https://github.com/ryangardner), [issue #65](https://github.com/chewiebug/GCViewer/pull/65))
+  * Parallel: support promotion failed events where type (`GC--`) name is interspersed with detailed events [issue #76](https://github.com/chewiebug/GCViewer/issues/76))
 
 ### [GCViewer 1.32](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.32.jar/download) 14.03.2013 (changes since 1.31) 
 [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-mac-1.32.zip/download)
