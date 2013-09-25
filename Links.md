@@ -1,6 +1,7 @@
 ## Some interesting links concerning garbage collection
 
 ### Know how about java gc
+(Sun / Oracle / OpenJDK)  
 [Javaworld article](http://www.javaworld.com/javaworld/jw-01-2002/jw-0111-hotspotgc.html) rather old but generations well explained  
 [Sun's memory management white paper](http://www.oracle.com/technetwork/java/javase/tech/memorymanagement-whitepaper-1-150020.pdf) lots of background knowledge but only up to java 1.5  
 [Oracle's tuning guide for java 6](http://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html) extensive information on all gc algorithms including recommendations (except G1)  
@@ -9,9 +10,10 @@
 [Angelika Langer's article on 'Garbage Collection Tuning' (German)](http://www.angelikalanger.com/Articles/EffectiveJava/27.GCTuning/27.GCTuning.html) helpful information on tuning goals and how to achieve them in German    
 [How to tame java GC pauses? (Alexay Ragozin)](http://java.dzone.com/articles/how-tame-java-gc-pauses) Tuning of large heaps (16GB and larger) using CMS
 ### JVM options
-[tagtraum industries list of vm flags](http://tagtraum.com/gcviewer-vmflags.html) The initial developer of GCViewer collected quite a few vm options (up to java 1.5)  
 [Alexey Ragozin's blog](http://blog.ragozin.info/2011/09/hotspot-jvm-garbage-collection-options.html) JVM garbage collection options cheat sheet very clearly laid out (including G1 options)  
+[options for performance tuning](http://www.techpaste.com/2012/02/java-command-line-options-jvm-performance-improvement/) Nicely commented list of command line options for Oracle JDK on techpaste.com  
 [Oracle's list of -XX options](http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html) includes defaults per option  
+[tagtraum industries list of vm flags](http://tagtraum.com/gcviewer-vmflags.html) The initial developer of GCViewer collected quite a few vm options (up to java 1.5)  
 
 ### (other) Tools
 [IBM's Garbage Collection and Memory Visualizer](http://www.ibm.com/developerworks/java/jdk/tools/gcmv/) very powerful analyser - doesn't support detailed G1 log files yet (only basic G1 logs [-verbose:gc or -XX:+PrintGC] as of 01/21/2012)
