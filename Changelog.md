@@ -21,7 +21,11 @@ If you prefer the source code:
   * G1: ignore output of `-XX:+PrintGCCause` (jdk 1.7.0_40, supplied by [Ryan Gardner](https://github.com/ryangardner), [issue #65](https://github.com/chewiebug/GCViewer/pull/77))
   * Parallel: support promotion failed events where type (`GC--`) name is interspersed with detailed events ([issue #76](https://github.com/chewiebug/GCViewer/issues/76))
   * support full datestamps near timestamps everywhere in a log line (jdk 1.7.0_40, [issue #80](https://github.com/chewiebug/GCViewer/issues/80))
+<<<<<<< HEAD
   * ignore output of `-XX:+PrintReferenceGC` ([issue #79](https://github.com/chewiebug/GCViewer/issues/79))
+=======
+  * ignore output of `-XX:+PrintReferenceGC` ([issue 79](https://github.com/chewiebug/GCViewer/issues/79))
+>>>>>>> branch 'master' of git@github.com:chewiebug/GCViewer.wiki.git
 
 ### [GCViewer 1.32](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.32.jar/download) 14.03.2013 (changes since 1.31) 
 [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-mac-1.32.zip/download)
