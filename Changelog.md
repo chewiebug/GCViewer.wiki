@@ -19,6 +19,7 @@ If you prefer the source code:
   * G1: support decimal values in the log format (supplied by [Stephan Schroevers](https://github.com/Stephan202), [issue #58](https://github.com/chewiebug/GCViewer/pull/58) and [Ryan Gardner](https://github.com/ryangardner), [issue #65](https://github.com/chewiebug/GCViewer/pull/65))
   * G1: ignore output of `-XX:+PrintAdaptiveSizePolicy` (supplied by [Ryan Gardner](https://github.com/ryangardner), [issue #65](https://github.com/chewiebug/GCViewer/pull/65))
   * G1: ignore output of `-XX:+PrintGCCause` (jdk 1.7.0_40, supplied by [Ryan Gardner](https://github.com/ryangardner), [issue #65](https://github.com/chewiebug/GCViewer/pull/77))
+  * G1: improve support for `-XX:+PrintTenuringDistribution` ([issue #63](https://github.com/chewiebug/GCViewer/pull/63)))  
   * Parallel: support promotion failed events where type (`GC--`) name is interspersed with detailed events ([issue #76](https://github.com/chewiebug/GCViewer/issues/76))
   * support full datestamps near timestamps everywhere in a log line (jdk 1.7.0_40, [issue #80](https://github.com/chewiebug/GCViewer/issues/80))
   * ignore output of `-XX:+PrintReferenceGC` ([issue #79](https://github.com/chewiebug/GCViewer/issues/79))
