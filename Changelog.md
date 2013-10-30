@@ -21,6 +21,7 @@ If you prefer the source code:
   * G1: ignore output of `-XX:+PrintGCCause` (jdk 1.7.0_40, supplied by [Ryan Gardner](https://github.com/ryangardner), [issue #65](https://github.com/chewiebug/GCViewer/pull/77))
   * G1: improve support for `-XX:+PrintTenuringDistribution` ([issue #63](https://github.com/chewiebug/GCViewer/pull/63)))  
   * Parallel: support promotion failed events where type (`GC--`) name is interspersed with detailed events ([issue #76](https://github.com/chewiebug/GCViewer/issues/76))
+  * CMS: ignore `GC locker: Trying...` in logs (supplied by [Michi Gysel](https://github.com/theScythe), [issue #83](https://github.com/chewiebug/GCViewer/issues/83))  
   * support full datestamps near timestamps everywhere in a log line (jdk 1.7.0_40, [issue #80](https://github.com/chewiebug/GCViewer/issues/80))
   * ignore output of `-XX:+PrintReferenceGC` ([issue #79](https://github.com/chewiebug/GCViewer/issues/79))
 
