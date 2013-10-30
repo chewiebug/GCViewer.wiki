@@ -5,8 +5,8 @@ If you prefer the source code:
 * latest in repository: https://github.com/chewiebug/GCViewer/zipball/master
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
  
-### [GCViewer 1.33-SNAPSHOT](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-SNAPSHOT.jar/download)  (changes since 1.32) 
-[download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-SNAPSHOT-dist-mac.zip/download)
+### [GCViewer 1.33](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download) 30.10.2013 (changes since 1.32) 
+[download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-dist-mac.zip/download)
 * general updates
   * fix isSignificant for fullGcPause on gui and in command line mode (supplied by [Yin Xunjun](https://github.com/elsewhere-), [issue #64](https://github.com/chewiebug/GCViewer/issues/64))
   * new menu items in the "help" menu: "readme" and "license"
