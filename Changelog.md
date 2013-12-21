@@ -4,7 +4,12 @@ If you prefer the source code:
 
 * latest in repository: https://github.com/chewiebug/GCViewer/zipball/master
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
- 
+
+### [GCViewer 1.34-SNAPSHOT](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download) (changes since 1.33) 
+[download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT-dist-mac.zip/download)
+* updates for Oracle / OpenJDK parser
+  * parsing of logfiles with datestamps but without timestamps [issue #51](https://github.com/chewiebug/GCViewer/issues/51)
+
 ### [GCViewer 1.33](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download) 30.10.2013 (changes since 1.32) 
 [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-dist-mac.zip/download)
 * general updates
