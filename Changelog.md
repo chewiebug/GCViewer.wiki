@@ -10,6 +10,7 @@ If you prefer the source code:
 * updates for Oracle / OpenJDK parser
   * parsing of logfiles with datestamps but without timestamps ([issue #51](https://github.com/chewiebug/GCViewer/issues/51))
   * ignore output of `-XX:+PrintCMSInitiationStatistics`
+  * save state of timestamp ruler (show time or date) (supplied by [Maciej Kwiecien](https://github.com/xylu), [issue #88](https://github.com/chewiebug/GCViewer/issues/88))
 
 ### [GCViewer 1.33](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download) 30.10.2013 (changes since 1.32) 
 [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-dist-mac.zip/download)
