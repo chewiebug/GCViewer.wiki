@@ -7,10 +7,12 @@ If you prefer the source code:
 
 ### [GCViewer 1.34-SNAPSHOT](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download) (changes since 1.33) 
 [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT-dist-mac.zip/download)
-* updates for Oracle / OpenJDK parser
-  * parsing of logfiles with datestamps but without timestamps ([issue #51](https://github.com/chewiebug/GCViewer/issues/51))
-  * ignore output of `-XX:+PrintCMSInitiationStatistics`
+* general updates
   * save state of timestamp ruler (show time or date) (supplied by [Maciej Kwiecien](https://github.com/xylu), [issue #88](https://github.com/chewiebug/GCViewer/issues/88))
+  * fix an issue in AboutDialog with NimbusLookAndFeel (supplied by [Frank Dietrich](https://github.com/SubOptimal), [issue #89](https://github.com/chewiebug/GCViewer/issues/89))
+* updates for Oracle / OpenJDK parser
+  * G1: parsing of logfiles with datestamps but without timestamps ([issue #51](https://github.com/chewiebug/GCViewer/issues/51))
+  * CMS: ignore output of `-XX:+PrintCMSInitiationStatistics`
 
 ### [GCViewer 1.33](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download) 30.10.2013 (changes since 1.32) 
 [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-dist-mac.zip/download)
