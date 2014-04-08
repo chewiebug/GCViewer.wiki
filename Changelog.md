@@ -10,6 +10,7 @@ If you prefer the source code:
 * general updates
   * save state of timestamp ruler (show time or date) (supplied by [Maciej Kwiecien](https://github.com/xylu), [issue #88](https://github.com/chewiebug/GCViewer/issues/88))
   * fix an issue in AboutDialog with NimbusLookAndFeel (supplied by [Frank Dietrich](https://github.com/SubOptimal), [issue #89](https://github.com/chewiebug/GCViewer/issues/89))
+  * "used heap" line correctly shows heap level at beginning and end of pause (before, length of pause was ignored) [issue #95](https://github.com/chewiebug/GCViewer/issues/95))
 * updates for Oracle / OpenJDK parser
   * G1: parsing of logfiles with datestamps but without timestamps ([issue #51](https://github.com/chewiebug/GCViewer/issues/51))
   * CMS: ignore output of `-XX:+PrintCMSInitiationStatistics`
