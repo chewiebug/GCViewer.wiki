@@ -14,6 +14,7 @@ If you prefer the source code:
   * new command line argument "-t <type>" to set export type (supplied by [Samuel Mendenhall](http://engineersamuel.github.io/dbits/), [issue #103](https://github.com/chewiebug/GCViewer/pull/103))
 * updates for Oracle / OpenJDK parser
   * G1: parsing of logfiles with datestamps but without timestamps ([issue #51](https://github.com/chewiebug/GCViewer/issues/51))
+  * G1: support `-XX:+PrintGCCause` in combination with `-XX:+PrintTenuringDistribution` ([issue #105](https://github.com/chewiebug/GCViewer/issues/105))
   * CMS: ignore output of `-XX:+PrintCMSInitiationStatistics`
 
 ### [GCViewer 1.33](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download) 30.10.2013 (changes since 1.32) 
