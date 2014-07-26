@@ -5,8 +5,8 @@ If you prefer the source code:
 * latest in repository: https://github.com/chewiebug/GCViewer/zipball/master
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
 
-### [GCViewer 1.34-SNAPSHOT](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download) (changes since 1.33) 
-[download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT-dist-mac.zip/download)
+### GCViewer 1.34-SNAPSHOT (changes since 1.33) 
+[download all platforms](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT-dist-mac.zip/download)
 * general updates
   * save state of timestamp ruler (show time or date) (supplied by [Maciej Kwiecien](https://github.com/xylu), [issue #88](https://github.com/chewiebug/GCViewer/issues/88))
   * fix an issue in AboutDialog with NimbusLookAndFeel (supplied by [Frank Dietrich](https://github.com/SubOptimal), [issue #89](https://github.com/chewiebug/GCViewer/issues/89))
@@ -17,8 +17,8 @@ If you prefer the source code:
   * G1: support `-XX:+PrintGCCause` in combination with `-XX:+PrintTenuringDistribution` ([issue #105](https://github.com/chewiebug/GCViewer/issues/105))
   * CMS: ignore output of `-XX:+PrintCMSInitiationStatistics`
 
-### [GCViewer 1.33](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download) 30.10.2013 (changes since 1.32) 
-[download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-dist-mac.zip/download)
+### GCViewer 1.33 30.10.2013 (changes since 1.32) 
+[download all platforms](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-dist-mac.zip/download)
 * general updates
   * fix isSignificant for fullGcPause on gui and in command line mode (supplied by [Yin Xunjun](https://github.com/elsewhere-), [issue #64](https://github.com/chewiebug/GCViewer/issues/64))
   * new menu items in the "help" menu: "readme" and "license"
