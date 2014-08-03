@@ -16,6 +16,7 @@ If you prefer the source code:
   * G1: parsing of logfiles with datestamps but without timestamps ([issue #51](https://github.com/chewiebug/GCViewer/issues/51))
   * G1: support `-XX:+PrintGCCause` in combination with `-XX:+PrintTenuringDistribution` ([issue #105](https://github.com/chewiebug/GCViewer/issues/105))
   * CMS: ignore output of `-XX:+PrintCMSInitiationStatistics`
+  * parse output produced by `-XX:+PrintGCApplicationStoppedTime`, show it in chart, event details and pause tabs (issues [#25](https://github.com/chewiebug/GCViewer/issues/25), [#90](https://github.com/chewiebug/GCViewer/issues/90), [#91](https://github.com/chewiebug/GCViewer/issues/91), [#106](https://github.com/chewiebug/GCViewer/issues/106))
 
 ### GCViewer 1.33 30.10.2013 (changes since 1.32) 
 [download all platforms](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-dist-mac.zip/download)
