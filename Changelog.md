@@ -6,7 +6,7 @@ If you prefer the source code:
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
 
 ### GCViewer 1.34-SNAPSHOT (changes since 1.33) 
-[download all platforms](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT-dist-mac.zip/download)
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download)
 * general updates
   * save state of timestamp ruler (show time or date) (supplied by [Maciej Kwiecien](https://github.com/xylu), [issue #88](https://github.com/chewiebug/GCViewer/issues/88))
   * fix an issue in AboutDialog with NimbusLookAndFeel (supplied by [Frank Dietrich](https://github.com/SubOptimal), [issue #89](https://github.com/chewiebug/GCViewer/issues/89))
@@ -19,11 +19,11 @@ If you prefer the source code:
   * parse output produced by `-XX:+PrintGCApplicationStoppedTime`, show it in chart, event details and pause tabs (issues [#25](https://github.com/chewiebug/GCViewer/issues/25), [#90](https://github.com/chewiebug/GCViewer/issues/90), [#91](https://github.com/chewiebug/GCViewer/issues/91), [#106](https://github.com/chewiebug/GCViewer/issues/106))
 
 ### GCViewer 1.33 30.10.2013 (changes since 1.32) 
-[download all platforms](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33-dist-mac.zip/download)
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download)
 * general updates
   * fix isSignificant for fullGcPause on gui and in command line mode (supplied by [Yin Xunjun](https://github.com/elsewhere-), [issue #64](https://github.com/chewiebug/GCViewer/issues/64))
   * new menu items in the "help" menu: "readme" and "license"
-  * change JDK version from 1.6 to 1.7
+  * change JDK version from 1.6 to 1.7 (no support for specific mac version any more)
   * fix display of "tenured heap" numbers in memory tab (derive from "young heap" when no information was present in event)
   * publish gcviewer to maven central (supplied by [Reinhard Nägele](https://github.com/unguiculus), [issue #54](https://github.com/chewiebug/GCViewer/pull/54))
   * command line mode supports generation of image files (supplied by [Eugene Zimichev](https://github.com/undefz), [issue #72](https://github.com/chewiebug/GCViewer/pull/72))
