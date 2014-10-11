@@ -6,15 +6,17 @@ If you prefer the source code:
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
 
 ### GCViewer 1.34-SNAPSHOT (changes since 1.33) 
-[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download)
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT-dist-mac.zip/download)
 * general updates
   * save state of timestamp ruler (show time or date) (supplied by [Maciej Kwiecien](https://github.com/xylu), [issue #88](https://github.com/chewiebug/GCViewer/issues/88))
   * fix an issue in AboutDialog with NimbusLookAndFeel (supplied by [Frank Dietrich](https://github.com/SubOptimal), [issue #89](https://github.com/chewiebug/GCViewer/issues/89))
   * "used heap" line correctly shows heap level at beginning and end of pause (before, length of pause was ignored) [issue #95](https://github.com/chewiebug/GCViewer/issues/95))
   * new command line argument "-t <type>" to set export type (supplied by [Samuel Mendenhall](http://engineersamuel.github.io/dbits/), [issue #103](https://github.com/chewiebug/GCViewer/pull/103))
+  * new metric `max heap after full gc` should help to determine max memory needed
 * updates for Oracle / OpenJDK parser
   * G1: parsing of logfiles with datestamps but without timestamps ([issue #51](https://github.com/chewiebug/GCViewer/issues/51))
   * G1: support `-XX:+PrintGCCause` in combination with `-XX:+PrintTenuringDistribution` ([issue #105](https://github.com/chewiebug/GCViewer/issues/105))
+  * G1: improve support for Java 8 (read full heap information for `Full gc` events)
   * CMS: ignore output of `-XX:+PrintCMSInitiationStatistics`
   * parse output produced by `-XX:+PrintGCApplicationStoppedTime`, show it in chart, event details and pause tabs (issues [#25](https://github.com/chewiebug/GCViewer/issues/25), [#90](https://github.com/chewiebug/GCViewer/issues/90), [#91](https://github.com/chewiebug/GCViewer/issues/91), [#106](https://github.com/chewiebug/GCViewer/issues/106))
 
