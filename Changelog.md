@@ -12,7 +12,8 @@ If you prefer the source code:
   * fix an issue in AboutDialog with NimbusLookAndFeel (supplied by [Frank Dietrich](https://github.com/SubOptimal), [issue #89](https://github.com/chewiebug/GCViewer/issues/89))
   * "used heap" line correctly shows heap level at beginning and end of pause (before, length of pause was ignored) [issue #95](https://github.com/chewiebug/GCViewer/issues/95))
   * new command line argument "-t <type>" to set export type (supplied by [Samuel Mendenhall](http://engineersamuel.github.io/dbits/), [issue #103](https://github.com/chewiebug/GCViewer/pull/103))
-  * new metric `max heap after full gc` should help to determine max memory needed
+  * new metric `max heap after full gc` should help to determine heap sizing
+  * new metric `max tenured heap after concurrent gc` and `avg tenured heap after concurrent gc` should also help to determine heap sizing
 * updates for Oracle / OpenJDK parser
   * G1: parsing of logfiles with datestamps but without timestamps ([issue #51](https://github.com/chewiebug/GCViewer/issues/51))
   * G1: support `-XX:+PrintGCCause` in combination with `-XX:+PrintTenuringDistribution` ([issue #105](https://github.com/chewiebug/GCViewer/issues/105))
