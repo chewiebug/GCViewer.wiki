@@ -6,7 +6,8 @@ If you prefer the source code:
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
 
 ### GCViewer 1.34-SNAPSHOT (changes since 1.33)
-last update see date of last [commit on master](https://github.com/chewiebug/GCViewer/commits/master) 
+_last update see date of last [commit on master](https://github.com/chewiebug/GCViewer/commits/master)_
+
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT-dist-mac.zip/download)
 * general updates
   * save state of timestamp ruler (show time or date) (supplied by [Maciej Kwiecien](https://github.com/xylu), [issue #88](https://github.com/chewiebug/GCViewer/issues/88))
