@@ -5,10 +5,9 @@ If you prefer the source code:
 * latest in repository: https://github.com/chewiebug/GCViewer/zipball/master
 * per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
 
-### GCViewer 1.34-SNAPSHOT (changes since 1.33)
-_last update see date of last [commit on master](https://github.com/chewiebug/GCViewer/commits/master)_
+### GCViewer 1.34 - 30.11.2014 (changes since 1.33)
 
-[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-SNAPSHOT-dist-mac.zip/download)
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34-dist-mac.zip/download)
 * general updates
   * save state of timestamp ruler (show time or date) (supplied by [Maciej Kwiecien](https://github.com/xylu), [issue #88](https://github.com/chewiebug/GCViewer/issues/88))
   * fix an issue in AboutDialog with NimbusLookAndFeel (supplied by [Frank Dietrich](https://github.com/SubOptimal), [issue #89](https://github.com/chewiebug/GCViewer/issues/89))
@@ -16,6 +15,7 @@ _last update see date of last [commit on master](https://github.com/chewiebug/GC
   * new command line argument "-t <type>" to set export type (supplied by [Samuel Mendenhall](http://engineersamuel.github.io/dbits/), [issue #103](https://github.com/chewiebug/GCViewer/pull/103))
   * new metric `max heap after full gc` should help to determine heap sizing
   * new metric `max tenured heap after concurrent gc` and `avg tenured heap after concurrent gc` should also help to determine heap sizing
+  * fix bug drawing total / tenured / young heap ([issue #111](https://github.com/chewiebug/GCViewer/issues/111))
 * updates for Oracle / OpenJDK parser
   * G1: parsing of logfiles with datestamps but without timestamps ([issue #51](https://github.com/chewiebug/GCViewer/issues/51))
   * G1: support `-XX:+PrintGCCause` in combination with `-XX:+PrintTenuringDistribution` ([issue #105](https://github.com/chewiebug/GCViewer/issues/105))
@@ -23,7 +23,7 @@ _last update see date of last [commit on master](https://github.com/chewiebug/GC
   * CMS: ignore output of `-XX:+PrintCMSInitiationStatistics`
   * parse output produced by `-XX:+PrintGCApplicationStoppedTime`, show it in chart, event details and pause tabs (issues [#25](https://github.com/chewiebug/GCViewer/issues/25), [#90](https://github.com/chewiebug/GCViewer/issues/90), [#91](https://github.com/chewiebug/GCViewer/issues/91), [#106](https://github.com/chewiebug/GCViewer/issues/106))
 
-### GCViewer 1.33 30.10.2013 (changes since 1.32) 
+### GCViewer 1.33 - 30.10.2013 (changes since 1.32) 
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.33.jar/download)
 * general updates
   * fix isSignificant for fullGcPause on gui and in command line mode (supplied by [Yin Xunjun](https://github.com/elsewhere-), [issue #64](https://github.com/chewiebug/GCViewer/issues/64))
