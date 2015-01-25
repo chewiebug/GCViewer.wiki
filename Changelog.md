@@ -12,11 +12,13 @@ If you prefer the source code:
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34.1-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34.1-SNAPSHOT-dist-mac.zip/download)
 * general updates
   * switch to jdk 8
+  * fix doclint errors for javadoc with jdk 8 (supplied by [Bernd Eckenfels](https://github.com/ecki), [issue #124](https://github.com/chewiebug/GCViewer/issues/124), [issue #125](https://github.com/chewiebug/GCViewer/issues/125))
   * preserve timezone information in datestamps (requires jdk 8; supplied by [Reinhard Nägele]
-(https://github.com/unguiculus), [issue #112](https://github.com/chewiebug/GCViewer/issues/112))
+(https://github.com/unguiculus), [issue #112](https://github.com/chewiebug/GCViewer/issues/112), [issue #113](https://github.com/chewiebug/GCViewer/issues/113))
   * fix test failure related to line endings ([issues #116](https://github.com/chewiebug/GCViewer/issues/116), [#120](https://github.com/chewiebug/GCViewer/issues/120))
 * updates for Oracle / OpenJDK parser
   * CMS: support combination of `-XX:+PrintTenuringDistribution` and `-XX:+PrintPromotionFailure` ([issue #94](https://github.com/chewiebug/GCViewer/issues/94))
+  * CMS: support combination of `-XX:+PrintTenuringDistribution` and `-XX:+PrintFLSStatistics` ([issue #127](https://github.com/chewiebug/GCViewer/issues/127))
 
 ### GCViewer 1.34 - 30.11.2014 (changes since 1.33)
 
