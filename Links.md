@@ -21,4 +21,5 @@
 [tagtraum industries list of vm flags](http://tagtraum.com/gcviewer-vmflags.html) The initial developer of GCViewer collected quite a few vm options (up to java 1.5)  
 
 ### (other) Tools
-[IBM's Garbage Collection and Memory Visualizer](http://www.ibm.com/developerworks/java/jdk/tools/gcmv/) very powerful analyser - doesn't support detailed G1 log files yet (only basic G1 logs [-verbose:gc or -XX:+PrintGC] as of 01/21/2012)
+[fasterj](http://fasterj.com/tools/gcloganalysers.shtml) - list of links to other gc log analysers.  
+[IBM's Garbage Collection and Memory Visualizer](http://www.ibm.com/developerworks/java/jdk/tools/gcmv/) very powerful analyser - doesn't support detailed G1 log files yet (only basic G1 logs [-verbose:gc or -XX:+PrintGC] as of 01/21/2012)  
