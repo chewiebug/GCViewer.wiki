@@ -7,9 +7,12 @@ If you prefer the source code:
 
 `SNAPSHOT` in a version name means 'build based on latest changes in source code'. SNAPSHOT-releases will be updated for every commit. You may register yourself for updates at sourceforge (click any download link and add your email address to the 'keep me updated' box).
 
-### GCViewer 1.34.1-SNAPSHOT (changes since 1.34)
+### GCViewer 1.35-SNAPSHOT (changes since 1.34.1)
+candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones/1.35)
 
-[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34.1-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34.1-SNAPSHOT-dist-mac.zip/download)
+### GCViewer 1.34.1 - 31.01.2015 (changes since 1.34)
+
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34.1.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34.1-dist-mac.zip/download)
 * general updates
   * switch to jdk 8
   * fix doclint errors for javadoc with jdk 8 (supplied by [Bernd Eckenfels](https://github.com/ecki), [issue #124](https://github.com/chewiebug/GCViewer/issues/124), [issue #125](https://github.com/chewiebug/GCViewer/issues/125))
