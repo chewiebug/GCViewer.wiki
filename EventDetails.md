@@ -1,6 +1,6 @@
 back to [[Features]]  
 The "Event details" tab shows you details about the events as they were parsed  
-![Screenshot](images/ScreenShot-EventDetails.png)  
+![Screenshot](images/Screenshot-EventDetails.png)  
 How to read this data?
 Every name represents a type of event that was parsed. To clarify how the names are built, here a short part of a gc log file (Sun / Oracle java 1.6 CMS algorithm, a few details are omitted):  
 ![Screenshot](images/EventDetails-GcLog.png)  
