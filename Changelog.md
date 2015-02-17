@@ -10,6 +10,10 @@ If you prefer the source code:
 ### GCViewer 1.35-SNAPSHOT (changes since 1.34.1)
 candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones/1.35)
 
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-SNAPSHOT-dist-mac.zip/download)
+* general updates
+  * improve recognition of log file types ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
+
 ### GCViewer 1.34.1 - 31.01.2015 (changes since 1.34)
 
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34.1.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.34.1-dist-mac.zip/download)
