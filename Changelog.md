@@ -13,6 +13,7 @@ candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-SNAPSHOT-dist-mac.zip/download)
 * general updates
   * improve recognition of log file types ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
+  * allow for "," in G1Ergonomics timestamps ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
 
 ### GCViewer 1.34.1 - 31.01.2015 (changes since 1.34)
 
