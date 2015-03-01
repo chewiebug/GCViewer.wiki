@@ -14,6 +14,7 @@ candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones
 * general updates
   * improve recognition of log file types ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
   * allow for "," in G1Ergonomics timestamps ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
+  * avoid negative pauses for "application stopped" events ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
 
 ### GCViewer 1.34.1 - 31.01.2015 (changes since 1.34)
 
