@@ -1,1 +1,1 @@
-please see https://github.com/chewiebug/GCViewer/blob/develop/LICENSE.txt
+License is GNU LGPL: https://github.com/chewiebug/GCViewer/blob/develop/LICENSE.txt
