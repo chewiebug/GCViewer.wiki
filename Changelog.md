@@ -13,6 +13,7 @@ candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-SNAPSHOT-dist-mac.zip/download)
 * general updates
   * improve recognition of log file types ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
+  * Command line graph generation random issue ([issue #130](https://github.com/chewiebug/GCViewer/issues/130))
 * updates for Oracle / OpenJDK parser
   * avoid negative pauses for "application stopped" events ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
   * G1: allow for "," in G1Ergonomics timestamps ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
