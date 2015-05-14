@@ -18,6 +18,7 @@ candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones
 * updates for Oracle / OpenJDK parser
   * avoid negative pauses for "application stopped" events ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
   * G1: allow for "," in G1Ergonomics timestamps ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
+  * CMS: handle combination of `-XX:+ScavengeBeforeRemark` and `-XX:+PrintHeapAtGC` ([issue #132](https://github.com/chewiebug/GCViewer/issues/132))
 
 ### GCViewer 1.34.1 - 31.01.2015 (changes since 1.34)
 
