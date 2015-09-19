@@ -15,6 +15,7 @@ candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones
   * improve recognition of log file types ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
   * Command line graph generation random issue ([issue #130](https://github.com/chewiebug/GCViewer/issues/130))
   * Chart can be exported from gui as "png" file (supplied by [Àngel Ollé Blázquez](https://github.com/aolle), [issue #131](https://github.com/chewiebug/GCViewer/issues/131))
+  * Update to summary gc log exporter (supplied by [Tony Mancill](https://github.com/tmancill), [issue #147](https://github.com/chewiebug/GCViewer/issues/147))
 * updates for Oracle / OpenJDK parser
   * avoid negative pauses for "application stopped" events ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
   * G1: allow for "," in G1Ergonomics timestamps ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
