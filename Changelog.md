@@ -19,7 +19,7 @@ candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones
 * updates for Oracle / OpenJDK parser
   * avoid negative pauses for "application stopped" events ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
   * G1: allow for "," in G1Ergonomics timestamps ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
-  * G1: handle extended "remark" event format in jdk1.8.0_60 ([issue 149](https://github.com/chewiebug/GCViewer/issues/149))
+  * G1: handle extended "remark" event format in jdk1.8.0_60 ([issue #149](https://github.com/chewiebug/GCViewer/issues/149))
   * CMS: handle combination of `-XX:+ScavengeBeforeRemark` and `-XX:+PrintHeapAtGC` ([issue #132](https://github.com/chewiebug/GCViewer/issues/132))
   * CMS: handle "," in "concurrent mode failure" timestamps ([issue #135](https://github.com/chewiebug/GCViewer/issues/135))
   * parallel: handle combination of `-XX:+PrintGCCause` and `-XX:+PrintTenuringDistribution` ([issue #140](https://github.com/chewiebug/GCViewer/issues/140))
