@@ -23,6 +23,7 @@ candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones
   * CMS: handle combination of `-XX:+ScavengeBeforeRemark` and `-XX:+PrintHeapAtGC` ([issue #132](https://github.com/chewiebug/GCViewer/issues/132))
   * CMS: handle "," in "concurrent mode failure" timestamps ([issue #135](https://github.com/chewiebug/GCViewer/issues/135))
   * parallel: handle combination of `-XX:+PrintGCCause` and `-XX:+PrintTenuringDistribution` ([issue #140](https://github.com/chewiebug/GCViewer/issues/140))
+  * CMS: handle output of `-XX:+PrintHeapBeforeFullGC` + `-XX:+PrintHeapAfterFullGC` ([issue #157](https://github.com/chewiebug/GCViewer/issues/157))
 
 ### GCViewer 1.34.1 - 31.01.2015 (changes since 1.34)
 
