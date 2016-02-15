@@ -2,8 +2,8 @@ On this page you find the description of all changes in the releases
 and the binary downloads.  
 If you prefer the source code:
 
-* latest in repository: https://github.com/chewiebug/GCViewer/zipball/master
-* per release: [tags section](https://github.com/chewiebug/GCViewer/tags)
+* latest in repository: https://github.com/chewiebug/GCViewer/zipball/develop
+* per release: [release section](https://github.com/chewiebug/GCViewer/releases)
 
 `SNAPSHOT` in a version name means 'build based on latest changes in source code'. SNAPSHOT-releases will be updated for every commit. You may register yourself for updates at sourceforge (click any download link and add your email address to the 'keep me updated' box).
 
