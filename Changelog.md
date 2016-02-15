@@ -17,6 +17,7 @@ candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones
   * Chart can be exported from gui as "png" file (supplied by [Àngel Ollé Blázquez](https://github.com/aolle), [issue #131](https://github.com/chewiebug/GCViewer/issues/131))
   * Update to summary gc log exporter (supplied by [Tony Mancill](https://github.com/tmancill), [issue #147](https://github.com/chewiebug/GCViewer/issues/147))
   * use native file dialog on OS X (supplied by [Christoph Grindstaff](https://github.com/cgrinds), [issue #123](https://github.com/chewiebug/GCViewer/pull/123))
+  * version info in info dialog / parse logs should now always be shown ([issue #163](https://github.com/chewiebug/GCViewer/pull/163))
 * updates for Oracle / OpenJDK parser
   * avoid negative pauses for "application stopped" events ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
   * G1: allow for "," in G1Ergonomics timestamps ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
