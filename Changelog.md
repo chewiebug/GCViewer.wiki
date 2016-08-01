@@ -22,6 +22,7 @@ candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones
   * show min / max interval for full gc (supplied by [Fred Rolland](https://github.com/rollandf), [issue #14](https://github.com/chewiebug/GCViewer/issues/14))
   * version info in info dialog / parse logs should now always be shown ([issue #163](https://github.com/chewiebug/GCViewer/pull/163))
   * export dialog shows directories (supplied by [Ondrej Mihályi](https://github.com/OndrejM), [issue #168](https://github.com/chewiebug/GCViewer/pull/168))
+  * prevent closing of JCheckBoxMenuItem in view menu (supplied by [Henry Lin](https://github.com/henray), [issue #173](https://github.com/chewiebug/GCViewer/pull/173))
 * updates for Oracle / OpenJDK parser
   * avoid negative pauses for "application stopped" events ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
   * G1: allow for "," in G1Ergonomics timestamps ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
