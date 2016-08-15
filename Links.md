@@ -1,7 +1,8 @@
 ## Some interesting links concerning garbage collection
 
 ### Know how about java gc
-##### General knowledge about Sun / Oracle / OpenJDK
+#### Sun / Oracle / OpenJDK
+##### General knowledge about
 [Javaworld article](http://www.javaworld.com/javaworld/jw-01-2002/jw-0111-hotspotgc.html) rather old but generations well explained  
 [Sun's memory management white paper](http://www.oracle.com/technetwork/java/javase/tech/memorymanagement-whitepaper-1-150020.pdf) lots of background knowledge but only up to java 1.5  
 [Oracle's tuning guide for java 6](http://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html) extensive information on all gc algorithms including recommendations (except G1)  
@@ -14,7 +15,9 @@
 [g1gc logs - Ergonomics -how to print and how to understand](https://blogs.oracle.com/g1gc/) Interpretation of `-XX:+PrintAdaptivePolicy` (blog article by Monica Beckwith)  
 [Monika Beckwith's presentation at JavaONE 2013 on G1](http://de.slideshare.net/MonicaBeckwith/con5497) Garbage-First Collector: Current and Future Adaptability and Ergonomics (including tuning tips)  
 [Garbage First Garbage Collector Tuning](http://www.oracle.com/technetwork/articles/java/g1gc-1984535.html) official tuning guide for G1 collector by Monica Beckwith  
-### JVM options
+#### IBM JVM
+[IBM Java Garbage Collection tuning by Chris Bailey](http://www-01.ibm.com/support/docview.wss?uid=swg27013824&aid=1)  
+### Oracle / OpenJDK JVM options
 [Alexey Ragozin's blog](http://blog.ragozin.info/2011/09/hotspot-jvm-garbage-collection-options.html) JVM garbage collection options cheat sheet very clearly laid out (including G1 options)  
 [options for performance tuning](http://www.techpaste.com/2012/02/java-command-line-options-jvm-performance-improvement/) Nicely commented list of command line options for Oracle JDK on techpaste.com  
 [Oracle's list of -XX options](http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html) includes defaults per option  
