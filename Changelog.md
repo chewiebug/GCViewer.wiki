@@ -7,10 +7,11 @@ If you prefer the source code:
 
 `SNAPSHOT` in a version name means 'build based on latest changes in source code'. SNAPSHOT-releases will be updated for every commit. You may register yourself for updates at sourceforge (click any download link and add your email address to the 'keep me updated' box).
 
-### GCViewer 1.35-SNAPSHOT (changes since 1.34.1)
-candidates see [milestone 1.35](https://github.com/chewiebug/GCViewer/milestones/1.35)
+### GCViewer 1.36-SNAPSHOT (changes since 1.35)
+candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones/1.36)
 
-[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-SNAPSHOT-dist-mac.zip/download)
+### GCViewer 1.35 - 28.06.2017 (changes since 1.34.1)
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-dist-mac.zip/download)
 * general updates
   * Read GCModel in a background thread (supplied by [Hans Bausewein](https://github.com/hbswn), [issue #87](https://github.com/chewiebug/GCViewer/issues/87))
     * For those, who use GCViewer as a library: This is a breaking change to DataReaderFacade.
