@@ -10,6 +10,11 @@ If you prefer the source code:
 ### GCViewer 1.36-SNAPSHOT (changes since 1.35)
 candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones/1.36)
 
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-SNAPSHOT-dist-mac.zip/download)
+
+* updates for Oracle / OpenJDK parser
+  * add preliminary support for Shenandoah gc algorithm  (supplied by [Mart Mägi](https://github.com/ophillan), [issue #87](https://github.com/chewiebug/GCViewer/pull/187))
+
 ### GCViewer 1.35 - 28.06.2017 (changes since 1.34.1)
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-dist-mac.zip/download)
 * general updates
