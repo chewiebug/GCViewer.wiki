@@ -21,8 +21,11 @@
 [Alexey Ragozin's blog](http://blog.ragozin.info/2011/09/hotspot-jvm-garbage-collection-options.html) JVM garbage collection options cheat sheet very clearly laid out (including G1 options)  
 [options for performance tuning](http://www.techpaste.com/2012/02/java-command-line-options-jvm-performance-improvement/) Nicely commented list of command line options for Oracle JDK on techpaste.com  
 [Oracle's list of -XX options](http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html) includes defaults per option  
-[tagtraum industries list of vm flags](http://tagtraum.com/gcviewer-vmflags.html) The initial developer of GCViewer collected quite a few vm options (up to java 1.5)  
+[tagtraum industries list of vm flags](http://tagtraum.com/gcviewer-vmflags.html) The initial developer of GCViewer collected quite a few vm options (up to java 1.5)
+[Unified JVM logging](http://openjdk.java.net/jeps/158) New logging system introduced with JDK 9
+[Unified Logging in Java 9 with the -Xlog option](https://blog.codefx.org/java/unified-logging-with-the-xlog-option/) Some help on using / configuring unified logging
 
 ### (other) Tools
+[gceasy](http://gceasy.io) - cloud gc analyser including recommendations on how to tune the application
 [fasterj](http://fasterj.com/tools/gcloganalysers.shtml) - list of links to other gc log analysers.  
 [IBM's Garbage Collection and Memory Visualizer](http://www.ibm.com/developerworks/java/jdk/tools/gcmv/) very powerful analyser - doesn't support detailed G1 log files yet (only basic G1 logs [-verbose:gc or -XX:+PrintGC] as of 01/21/2012)  
