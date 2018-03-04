@@ -4,6 +4,7 @@
 ### Sun / Oracle / OpenJDK
 #### General knowledge about
 * [Oracle's garbage collection tuning guide for java 9](https://docs.oracle.com/javase/9/gctuning/toc.htm) extensive information on all gc algorithms including recommendations
+* [GC algorithms basics](https://plumbr.io/handbook/garbage-collection-algorithms) nice explanation of gc algorithms on plumbr.io
 * [Javaworld article](http://www.javaworld.com/javaworld/jw-01-2002/jw-0111-hotspotgc.html) rather old but generations well explained
 * [Angelika Langer's article on garbage collection algorithms (German)](http://www.angelikalanger.com/Articles/EffectiveJava/26.GarbageCollection/26.GarbageCollection.html) in depth information on gc algorithms written in German
 * [Angelika Langer's article on 'Garbage Collection Tuning' (German)](http://www.angelikalanger.com/Articles/EffectiveJava/27.GCTuning/27.GCTuning.html) helpful information on tuning goals and how to achieve them in German
@@ -11,6 +12,7 @@
 * [Unified JVM logging](http://openjdk.java.net/jeps/158) New logging system introduced with JDK 9
 * [Unified Logging in Java 9 with the -Xlog option](https://blog.codefx.org/java/unified-logging-with-the-xlog-option/) Some help on using / configuring unified logging
 #### G1 algorithm
+* [G1 Garbage Collector in Action](https://plumbr.io/blog/garbage-collection/g1-garbage-collector-in-action) understand G1 collector logs (plumber.io)
 * [Eric Bruno (Dr. Dobb's) explains G1](http://drdobbs.com/jvm/219401061) how does G1 work?
 * [Monika Beckwith's presentation at JavaONE 2013 on G1](http://de.slideshare.net/MonicaBeckwith/con5497) Garbage-First Collector: Current and Future Adaptability and Ergonomics (including tuning tips)
 * [Garbage First Garbage Collector Tuning](http://www.oracle.com/technetwork/articles/java/g1gc-1984535.html) official tuning guide for G1 collector by Monica Beckwith
