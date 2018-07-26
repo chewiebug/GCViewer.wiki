@@ -12,6 +12,8 @@ candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones
 
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-SNAPSHOT-dist-mac.zip/download)
 
+* general updates
+  * add support for Go GC logging (supplied by [Roland Illig](https://github.com/rillig), [issue #187](https://github.com/chewiebug/GCViewer/pull/196))
 * updates for Oracle / OpenJDK parser
   * add support for Shenandoah gc algorithm in unified gc logging format (supplied by [Mart Mägi](https://github.com/ophillan), [issue #187](https://github.com/chewiebug/GCViewer/pull/187))
   * add initial support for Shenandoah gc algormithm in "old" gc logging format ([issue #198](https://github.com/chewiebug/GCViewer/issues/198))
