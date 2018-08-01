@@ -19,12 +19,14 @@ candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones
   * add initial support for Shenandoah gc algormithm in "old" gc logging format ([issue #198](https://github.com/chewiebug/GCViewer/issues/198))
   * add support for unified gc logging for all algorithms ([issue #155](https://github.com/chewiebug/GCViewer/pull/155))
   * enhance information of "summary gc log" export (supplied by [Auston McReynolds](https://github.com/amcrn), [issue #199](https://github.com/chewiebug/GCViewer/issues/199), [issue #201](https://github.com/chewiebug/GCViewer/pull/201), [issue #203](https://github.com/chewiebug/GCViewer/pull/203))
+  * handling of System.gc() events generalised (supplied by [Krzysztof Burek](https://github.com/krzysztofburek), [issue #200](https://github.com/chewiebug/GCViewer/issues/200))
+    * **breaking change** for developers: All events containing "System" were removed from AbstractGCEvent; System.gc() events can be queried by AbstractGCEvent#isSystem()
 
 ### GCViewer 1.35 - 28.06.2017 (changes since 1.34.1)
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.35-dist-mac.zip/download)
 * general updates
   * Read GCModel in a background thread (supplied by [Hans Bausewein](https://github.com/hbswn), [issue #87](https://github.com/chewiebug/GCViewer/issues/87))
-    * For those, who use GCViewer as a library: This is a breaking change to DataReaderFacade.
+    * For those, who use GCViewer as a library: This is a **breaking change** to DataReaderFacade.
   * improve recognition of log file types ([issue #128](https://github.com/chewiebug/GCViewer/issues/128))
   * Command line graph generation random issue ([issue #130](https://github.com/chewiebug/GCViewer/issues/130))
   * Chart can be exported from gui as "png" file (supplied by [Àngel Ollé Blázquez](https://github.com/aolle), [issue #131](https://github.com/chewiebug/GCViewer/issues/131))
