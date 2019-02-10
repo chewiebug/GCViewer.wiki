@@ -3,7 +3,8 @@
 ## Know how about java gc
 ### Sun / Oracle / OpenJDK
 #### General knowledge about
-* [Oracle's garbage collection tuning guide for java 9](https://docs.oracle.com/javase/9/gctuning/toc.htm) extensive information on all gc algorithms including recommendations
+* [HotSpot Virtual Machine Garbage Collection Tuning Guide java 11](https://docs.oracle.com/en/java/javase/11/gctuning/index.html) extensive information on all gc algorithms including recommendations
+* [HotSpot Virtual Machine Garbage Collection Tuning Guide java 8](https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/) extensive information on all gc algorithms including recommendations
 * [GC algorithms basics](https://plumbr.io/handbook/garbage-collection-algorithms) nice explanation of gc algorithms on plumbr.io
 * [Javaworld article](http://www.javaworld.com/javaworld/jw-01-2002/jw-0111-hotspotgc.html) rather old but generations well explained
 * [Angelika Langer's article on garbage collection algorithms (German)](http://www.angelikalanger.com/Articles/EffectiveJava/26.GarbageCollection/26.GarbageCollection.html) in depth information on gc algorithms written in German
