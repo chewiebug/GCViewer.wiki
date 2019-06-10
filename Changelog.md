@@ -18,6 +18,7 @@ candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones
   * add support for Shenandoah gc algorithm in unified gc logging format (supplied by [Mart Mägi](https://github.com/ophillan), [issue #187](https://github.com/chewiebug/GCViewer/pull/187))
   * add initial support for Shenandoah gc algormithm in "old" gc logging format ([issue #198](https://github.com/chewiebug/GCViewer/issues/198))
   * add support for unified gc logging for all algorithms ([issue #155](https://github.com/chewiebug/GCViewer/pull/155))
+  * add support for zgc algorithm (supplied by [Yanqi Li](https://github.com/yanqilee), [issue #216](https://github.com/chewiebug/GCViewer/pull/216))
   * enhance information of "summary gc log" export (supplied by [Auston McReynolds](https://github.com/amcrn), [issue #199](https://github.com/chewiebug/GCViewer/issues/199), [issue #201](https://github.com/chewiebug/GCViewer/pull/201), [issue #203](https://github.com/chewiebug/GCViewer/pull/203))
   * handling of System.gc() events generalised (supplied by [Krzysztof Burek](https://github.com/krzysztofburek), [issue #200](https://github.com/chewiebug/GCViewer/issues/200))
     * **breaking change** for developers: All events containing "System" were removed from AbstractGCEvent; System.gc() events can be queried by AbstractGCEvent#isSystem()
@@ -54,7 +55,7 @@ candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones
   * switch to jdk 8
   * fix doclint errors for javadoc with jdk 8 (supplied by [Bernd Eckenfels](https://github.com/ecki), [issue #124](https://github.com/chewiebug/GCViewer/issues/124), [issue #125](https://github.com/chewiebug/GCViewer/issues/125))
   * preserve timezone information in datestamps (requires jdk 8; supplied by [Reinhard Nägele]
-(https://github.com/unguiculus), [issue #112](https://github.com/chewiebug/GCViewer/issues/112), [issue #113](https://github.com/chewiebug/GCViewer/issues/113))
+(<https://github.com/unguiculus>), [issue #112](https://github.com/chewiebug/GCViewer/issues/112), [issue #113](https://github.com/chewiebug/GCViewer/issues/113))
   * fix test failure related to line endings ([issues #116](https://github.com/chewiebug/GCViewer/issues/116), [#120](https://github.com/chewiebug/GCViewer/issues/120))
 * updates for Oracle / OpenJDK parser
   * CMS: support combination of `-XX:+PrintTenuringDistribution` and `-XX:+PrintPromotionFailure` ([issue #94](https://github.com/chewiebug/GCViewer/issues/94))
@@ -118,7 +119,7 @@ candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones
   * better support for JRockit 1.5 (supplied by [Rupesh Ramachandran](https://github.com/rupeshr), [issue #45](https://github.com/chewiebug/GCViewer/issues/45))
   * support for JRockit 1.6 (supplied by [Rupesh Ramachandran](https://github.com/rupeshr), [issue #29]( https://github.com/chewiebug/GCViewer/pull/29))
 * updates for IBM parser
-  * support large numbers in J9 log files (supplied by [Bernd Eckenfels](https://github.com/ecki) + [Scott Fraser](https://github.com/sfraser), [issue #40] (https://github.com/chewiebug/GCViewer/issues/40))
+  * support large numbers in J9 log files (supplied by [Bernd Eckenfels](https://github.com/ecki) + [Scott Fraser](https://github.com/sfraser), [issue #40] (<https://github.com/chewiebug/GCViewer/issues/40>))
 
 ### [GCViewer 1.31](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.31.zip/download) 14.07.2012 (changes since 1.31-RC5)
 * updates to the Sun / Oracle G1 parser
