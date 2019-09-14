@@ -14,6 +14,7 @@ candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones
 
 * general updates
   * add support for Go GC logging (supplied by [Roland Illig](https://github.com/rillig), [issue #187](https://github.com/chewiebug/GCViewer/pull/196))
+  * fix png export to use current configuration (supplied by [Sandro Rossi](https://github.com/rossisandro), [issue #129](https://github.com/chewiebug/GCViewer/pull/227)
 * updates for Oracle / OpenJDK parser
   * add support for Shenandoah gc algorithm in unified gc logging format (supplied by [Mart Mägi](https://github.com/ophillan), [issue #187](https://github.com/chewiebug/GCViewer/pull/187))
   * add initial support for Shenandoah gc algormithm in "old" gc logging format ([issue #198](https://github.com/chewiebug/GCViewer/issues/198))
