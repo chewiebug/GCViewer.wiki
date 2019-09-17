@@ -21,6 +21,7 @@ candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones
   * add support for unified gc logging for all algorithms ([issue #155](https://github.com/chewiebug/GCViewer/pull/155))
   * add support for zgc algorithm (supplied by [Yanqi Li](https://github.com/yanqilee) and [Mary Sunitha Joseph](https://github.com/Marysunithajoseph), [issue #216](https://github.com/chewiebug/GCViewer/pull/216))
   * enhance information of "summary gc log" export (supplied by [Auston McReynolds](https://github.com/amcrn), [issue #199](https://github.com/chewiebug/GCViewer/issues/199), [issue #201](https://github.com/chewiebug/GCViewer/pull/201), [issue #203](https://github.com/chewiebug/GCViewer/pull/203))
+  * add support for "uptimemillis" (supplied by [Dennis Lawler](https://github.com/drawlerr), [issue #228](https://github.com/chewiebug/GCViewer/pull/228))
   * handling of System.gc() events generalised (supplied by [Krzysztof Burek](https://github.com/krzysztofburek), [issue #200](https://github.com/chewiebug/GCViewer/issues/200))
     * **breaking change** for developers: All events containing "System" were removed from AbstractGCEvent; System.gc() events can be queried by AbstractGCEvent#isSystem()
 
