@@ -7,10 +7,8 @@ If you prefer the source code:
 
 `SNAPSHOT` in a version name means 'build based on latest changes in source code'. SNAPSHOT-releases will be updated for every commit. You may register yourself for updates at sourceforge (click any download link and add your email address to the 'keep me updated' box).
 
-### GCViewer 1.36-SNAPSHOT (changes since 1.35)
-candidates see [milestone 1.36](https://github.com/chewiebug/GCViewer/milestones/1.36)
-
-[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-SNAPSHOT-dist-mac.zip/download)
+### GCViewer 1.36 - 30.11.2019 (changes since 1.35)
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-dist-mac.zip/download)
 
 * general updates
   * add support for Go GC logging (supplied by [Roland Illig](https://github.com/rillig), [issue #187](https://github.com/chewiebug/GCViewer/pull/196))
