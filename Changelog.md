@@ -10,6 +10,9 @@ If you prefer the source code:
 ### GCViewer 1.37-SNAPSHOT (changes since 1.36)
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.37-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.37-SNAPSHOT-dist-mac.zip/download)
 
+* general updates
+  * add median and some percentiles to the "event details" tab ([issue #139](https://github.com/chewiebug/GCViewer/issues/139))
+
 ### GCViewer 1.36 - 30.11.2019 (changes since 1.35)
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-dist-mac.zip/download)
 
