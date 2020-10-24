@@ -12,6 +12,7 @@ If you prefer the source code:
 
 * general updates
   * add median and some percentiles to the "event details" tab ([issue #139](https://github.com/chewiebug/GCViewer/issues/139))
+  * fix quitting on macOS (supplied by [Johan Kaving](https://github.com/jkaving), [issue #248](https://github.com/chewiebug/GCViewer/pull/248))
 
 ### GCViewer 1.36 - 30.11.2019 (changes since 1.35)
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-dist-mac.zip/download)
