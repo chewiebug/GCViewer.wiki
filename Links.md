@@ -3,17 +3,18 @@
 ## Know how about java gc
 ### Sun / Oracle / OpenJDK
 #### General knowledge about
-* [HotSpot Virtual Machine Garbage Collection Tuning Guide java 11](https://docs.oracle.com/en/java/javase/11/gctuning/index.html) extensive information on all gc algorithms including recommendations
-* [HotSpot Virtual Machine Garbage Collection Tuning Guide java 8](https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/) extensive information on all gc algorithms including recommendations
 * [GC algorithms basics](https://plumbr.io/handbook/garbage-collection-algorithms) nice explanation of gc algorithms on plumbr.io
 * [Oracle Java Magazine: Understanding the JDK’s New Superfast Garbage Collectors](https://blogs.oracle.com/javamagazine/understanding-the-jdks-new-superfast-garbage-collectors)
-* [Javaworld article](http://www.javaworld.com/javaworld/jw-01-2002/jw-0111-hotspotgc.html) rather old but generations well explained
 * [Angelika Langer's article on garbage collection algorithms (German)](http://www.angelikalanger.com/Articles/EffectiveJava/26.GarbageCollection/26.GarbageCollection.html) in depth information on gc algorithms written in German
 * [Angelika Langer's article on 'Garbage Collection Tuning' (German)](http://www.angelikalanger.com/Articles/EffectiveJava/27.GCTuning/27.GCTuning.html) helpful information on tuning goals and how to achieve them in German
-* [How to tame java GC pauses? (Alexay Ragozin)](http://java.dzone.com/articles/how-tame-java-gc-pauses) Tuning of large heaps (16GB and larger) using CMS
+* [Articles related to garbage collection (Alexay Ragozin)](https://blog.ragozin.info/p/garbage-collection.html) Some interesting articles about java garbage collection (mainly CMS)
 * [Unified JVM logging](http://openjdk.java.net/jeps/158) New logging system introduced with JDK 9
 * [Unified Logging in Java 9 with the -Xlog option](https://blog.codefx.org/java/unified-logging-with-the-xlog-option/) Some help on using / configuring unified logging
 * [Java GC Causes Distilled](https://dzone.com/articles/java-gc-causes-distilled) Description for gc causes
+#### Tuning Guides
+* [HotSpot Virtual Machine Garbage Collection Tuning Guide java 11](https://docs.oracle.com/en/java/javase/11/gctuning/index.html) extensive information on all gc algorithms including recommendations
+* [HotSpot Virtual Machine Garbage Collection Tuning Guide java 8](https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/) extensive information on all gc algorithms including recommendations
+* [HotSpot JVM Performance Tuning Guidelines (Ionut Balosin)](https://ionutbalosin.com/2020/01/hotspot-jvm-performance-tuning-guidelines/) nice list of tuning flags and their description 
 #### ZGC algorithm
 * [Java's new Z Garbage Collector (ZGC) is very exciting](https://www.opsian.com/blog/javas-new-zgc-is-very-exciting/) Very good introduction into the workings of ZGC
 * [ZGC - Low Latency GC for OpenJDK with Stefan Karlsson and Per Liden](https://www.youtube.com/watch?v=tShc0dyFtgw) Very good introduction into the current state of ZGC
