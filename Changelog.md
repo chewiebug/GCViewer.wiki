@@ -14,6 +14,7 @@ If you prefer the source code:
   * add median and some percentiles to the "event details" tab ([issue #139](https://github.com/chewiebug/GCViewer/issues/139))
   * fix quitting on macOS (supplied by [Johan Kaving](https://github.com/jkaving), [issue #248](https://github.com/chewiebug/GCViewer/pull/248))
   * Tuned data panel tabs content alignment to have more consistent UI (supplied by [Nikolay Khramchenkov](https://github.com/xnike), [issue #250](https://github.com/chewiebug/GCViewer/pull/250)
+  * improved support of OpenJDK 17 G1 gc logs ([issue #258](https://github.com/chewiebug/GCViewer/issues/258))
 
 ### GCViewer 1.36 - 30.11.2019 (changes since 1.35)
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-dist-mac.zip/download)
