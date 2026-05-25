@@ -7,15 +7,19 @@ If you prefer the source code:
 
 `SNAPSHOT` in a version name means 'build based on latest changes in source code'. SNAPSHOT-releases will be updated for every commit. You may register yourself for updates at sourceforge (click any download link and add your email address to the 'keep me updated' box).
 
-### GCViewer 1.37-SNAPSHOT (changes since 1.36)
-[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.37-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.37-SNAPSHOT-dist-mac.zip/download)
+### GCViewer 1.37 - 25.05.2026 (changes since 1.36)
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.37.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.37-dist-mac.zip/download)
 
 * general updates
-  * add median and some percentiles to the "event details" tab ([issue #139](https://github.com/chewiebug/GCViewer/issues/139))
   * fix quitting on macOS (supplied by [Johan Kaving](https://github.com/jkaving), [issue #248](https://github.com/chewiebug/GCViewer/pull/248))
   * Tuned data panel tabs content alignment to have more consistent UI (supplied by [Nikolay Khramchenkov](https://github.com/xnike), [issue #250](https://github.com/chewiebug/GCViewer/pull/250))
-  * improved support of OpenJDK 17 G1 gc logs ([issue #258](https://github.com/chewiebug/GCViewer/issues/258))
+  * fix(typo): corrects typo in project README (supplied by [Jeffrey Swan](https://github.com/plan-do-break-fix), [issue #253](https://github.com/chewiebug/GCViewer/pull/253))
   * add ability to zoom via scroll wheel (supplied by [Matt Foulks](https://github.com/mfoulks3200), [issue #263](https://github.com/chewiebug/GCViewer/pull/263))
+* updates for Oracle / OpenJDK parser
+  * support "Total time for which application threads were stopped" in DataReaderUnifiedJvmLogging ([issue #255](https://github.com/chewiebug/GCViewer/pull/255))
+  * Support to parse PrintGCID (supplied by [Leslie Zhai](https://github.com/xiangzhai), [issue #260](https://github.com/chewiebug/GCViewer/pull/260))
+  * enhance support for zgc and shenandoah (supplied by [Cui Weiloong](https://github.com/CuiWeiloong), [issue #261](https://github.com/chewiebug/GCViewer/pull/261))
+  * support all of unified JVM logging decorations (supplied by [mayswind](https://github.com/mayswind) in [issue #269](https://github.com/chewiebug/GCViewer/pull/269))
 
 ### GCViewer 1.36 - 30.11.2019 (changes since 1.35)
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.36-dist-mac.zip/download)
