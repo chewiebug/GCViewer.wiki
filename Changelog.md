@@ -7,6 +7,12 @@ If you prefer the source code:
 
 `SNAPSHOT` in a version name means 'build based on latest changes in source code'. SNAPSHOT-releases will be updated for every commit. You may register yourself for updates at sourceforge (click any download link and add your email address to the 'keep me updated' box).
 
+### GCViewer 1.38-SNAPSHOT (changes since 1.37)
+[download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.38-SNAPSHOT.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.38-SNAPSHOT-dist-mac.zip/download)
+
+* updates for Oracle / OpenJDK parser
+  * improve support for parallel GC in unified JVM logging (JDK 25): added "Forward" and "Adjust Pointers" phases, ignore metaspace preamble lines ([issue #291](https://github.com/chewiebug/GCViewer/issues/291))
+
 ### GCViewer 1.37 - 25.05.2026 (changes since 1.36)
 [download](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.37.jar/download) | [download mac version](http://sourceforge.net/projects/gcviewer/files/gcviewer-1.37-dist-mac.zip/download)
 
